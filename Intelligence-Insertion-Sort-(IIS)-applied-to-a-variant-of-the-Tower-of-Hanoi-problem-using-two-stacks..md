@@ -1,4 +1,4 @@
-Title: Intelligence Insertion Sort (IIS) applied to a variant of the Tower of Hanoi problem using two stacks.
+### Title: Intelligence Insertion Sort (IIS) applied to a variant of the Tower of Hanoi problem using two stacks.
 
 ![hanoi](https://github.com/user-attachments/assets/15985321-b9a9-402c-a67d-3b1e1ed819af)
 
@@ -11,12 +11,12 @@ Title: Intelligence Insertion Sort (IIS) applied to a variant of the Tower of Ha
 
 
 
-Abstract
+#### Abstract
 
 The Tower of Hanoi problem is a classic puzzle often used to illustrate recursive algorithms. Traditional solutions employ three stacks (or rods) to move disks from one rod to another under strict constraints. This study examines a variant involving only two stacks, presenting unique challenges in disk placement and optimization due to space limitations and restricted movement. We propose the Intelligence Insertion Sort (IIS) algorithm to tackle this two-stack version efficiently, inspired by the need for minimal and ordered transfers. We analyze the IIS algorithm against traditional sorting algorithms like Bubble Sort, Quick Sort, Insertion Sort, Radix Sort, and Merge Sort, demonstrating the efficiency of IIS in minimizing moves while maintaining sorted order. This paper illustrates IIS's application in memory management and sorting within constrained environments.
 
 
-1. Introduction
+#### 1. Introduction
 
 The Tower of Hanoi problem traditionally involves three stacks and a set of disks of decreasing size that must be moved from one initial stack to a target stack. The objective is to transfer all disks while adhering to specific rules regarding disk size hierarchy. However, when restricted to two stacks, the absence of an intermediary stack demands a novel approach to maintain ordered disk transfers without excessive temporary moves.
 
@@ -24,7 +24,7 @@ To solve this variant efficiently, we introduce Intelligence Insertion Sort (IIS
 
 
 
-2. Problem Definition
+#### 2. Problem Definition
 
 sa : swap a - swap the first 2 elements at the top of stack a. Do nothing if there is only one or no element).
 sb : swap b - swap the first 2 elements at the top of stack b. Do nothing if there is only one or no element).
@@ -43,7 +43,7 @@ Temporary Storage: Disks can be moved back to Stack A when necessary, but the go
 The problem resembles the challenges found in sorting algorithms but requires stack-specific adjustments to meet the constraints effectively.
 
 
-3. Intelligence Insertion Sort (IIS) Approach
+#### 3. Intelligence Insertion Sort (IIS) Approach
 3.1 Overview
 The IIS algorithm applies the principles of insertion sort to disk placement within stacks, utilizing a "push-swap" mechanism inspired by stack-based sorting algorithms. By moving disks in a way that resembles insertion sorting, IIS maintains an ordered sequence with minimal backtracking, optimizing for scenarios where only two stacks are available.
 
@@ -94,7 +94,7 @@ while StackB is not empty:
 
 
 
-4. Benchmark Comparison of Sorting Algorithms
+#### 4. Benchmark Comparison of Sorting Algorithms
 
 To evaluate the effectiveness of IIS, we compared its performance against established sorting algorithms: Bubble Sort, Quick Sort, Insertion Sort, Radix Sort, and Merge Sort. Each algorithm was adapted to work in a two-stack environment where moves are minimized, but they maintain their inherent sorting properties.
 
@@ -118,7 +118,7 @@ The IIS algorithm demonstrated superior performance in terms of minimal move cou
 
 
 
-5. Complexity Analysis
+#### 5. Complexity Analysis
 
 5.1 Time Complexity
 
@@ -131,7 +131,7 @@ IIS requires only the two stacks provided, maintaining an auxiliary space comple
 
 
 
-6. Applications and Discussion
+#### 6. Applications and Discussion
 
 The IIS algorithm has significant implications beyond the Tower of Hanoi problem, especially in areas within constrained memory environments such as AI. 
 
@@ -142,18 +142,18 @@ The benchmark results suggest that IIS can provide efficient sorting capabilitie
 
 
 
-7. Conclusion
+#### 7. Conclusion
 
 We presented an intelligence-based insertion sort approach for solving a two-stack variant of the Tower of Hanoi problem. Compared to other sorting algorithms, IIS minimizes moves effectively, demonstrating a practical application of insertion sort principles to stack-based sorting under constraints. Future work could explore enhancements to IIS or its adaptation for larger disk sets, additional stack constraints, or other memory-restricted environments.
 
 
 
-8. Future Work
+#### 8. Future Work
 
 Further research could focus on extending IIS to variants with more complex constraints or exploring hybrid algorithms that combine IIS with quicksort-like partitioning for larger data sets. Adapting IIS to handle other constrained sorting problems beyond stack-based environments could also yield interesting results.
 
 
-References
+#### References
 
 1. D.E. Knuth, The Art of Computer Programming, Vol. 3: Sorting and Searching, Addison-Wesley, 1998.
 2. H.S. Wilf, Algorithms and Complexity, Prentice Hall, 1986.
