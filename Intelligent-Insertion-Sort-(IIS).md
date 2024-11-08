@@ -1,4 +1,4 @@
-### Title: Intelligence Insertion Sort (IIS) applied to a variant of the Tower of Hanoi problem using two stacks.
+### Title: Intelligent Insertion Sort (IIS) applied to a variant of the Tower of Hanoi problem using two stacks.
 
 ![hanoi](https://github.com/user-attachments/assets/15985321-b9a9-402c-a67d-3b1e1ed819af)
 
@@ -13,14 +13,14 @@
 
 #### Abstract
 
-The Tower of Hanoi problem is a classic puzzle often used to illustrate recursive algorithms. Traditional solutions employ three stacks (or rods) to move disks from one rod to another under strict constraints. This study examines a variant involving only two stacks, presenting unique challenges in disk placement and optimization due to space limitations and restricted movement. We propose the Intelligence Insertion Sort (IIS) algorithm to tackle this two-stack version efficiently, inspired by the need for minimal and ordered transfers. We analyze the IIS algorithm against traditional sorting algorithms like Bubble Sort, Quick Sort, Insertion Sort, Radix Sort, and Merge Sort, demonstrating the efficiency of IIS in minimizing moves while maintaining sorted order. This paper illustrates IIS's application in memory management and sorting within constrained environments.
+The Tower of Hanoi problem is a classic puzzle often used to illustrate recursive algorithms. Traditional solutions employ three stacks (or rods) to move disks from one rod to another under strict constraints. This study examines a variant involving only two stacks, presenting unique challenges in disk placement and optimization due to space limitations and restricted movement. We propose the Intelligent Insertion Sort (IIS) algorithm to tackle this two-stack version efficiently, inspired by the need for minimal and ordered transfers. We analyze the IIS algorithm against traditional sorting algorithms like Bubble Sort, Quick Sort, Insertion Sort, Radix Sort, and Merge Sort, demonstrating the efficiency of IIS in minimizing moves while maintaining sorted order. This paper illustrates IIS's application in memory management and sorting within constrained environments.
 
 
 #### 1. Introduction
 
 The Tower of Hanoi problem traditionally involves three stacks and a set of disks of decreasing size that must be moved from one initial stack to a target stack. The objective is to transfer all disks while adhering to specific rules regarding disk size hierarchy. However, when restricted to two stacks, the absence of an intermediary stack demands a novel approach to maintain ordered disk transfers without excessive temporary moves.
 
-To solve this variant efficiently, we introduce Intelligence Insertion Sort (IIS). This approach leverages the principles of insertion sort with a "push" and "swap" mechanism tailored for stacks, maintaining a sorted sequence with minimal temporary moves. We evaluate IIS by comparing it with established sorting algorithms to highlight its advantages in scenarios where resource limitations are critical.
+To solve this variant efficiently, we introduce Intelligent Insertion Sort (IIS). This approach leverages the principles of insertion sort with a "push" and "swap" mechanism tailored for stacks, maintaining a sorted sequence with minimal temporary moves. We evaluate IIS by comparing it with established sorting algorithms to highlight its advantages in scenarios where resource limitations are critical.
 
 
 
@@ -44,7 +44,7 @@ Temporary Storage: Disks can be moved back to Stack A when necessary, but the go
 The problem resembles the challenges found in sorting algorithms but requires stack-specific adjustments to meet the constraints effectively.
 
 
-#### 3. Intelligence Insertion Sort (IIS) Approach
+#### 3. Intelligent Insertion Sort (IIS) Approach
 3.1 Overview
 The IIS algorithm applies the principles of insertion sort to disk placement within stacks, utilizing a "push-swap" mechanism inspired by stack-based sorting algorithms. By moving disks in a way that resembles insertion sorting, IIS maintains an ordered sequence with minimal backtracking, optimizing for scenarios where only two stacks are available.
 
