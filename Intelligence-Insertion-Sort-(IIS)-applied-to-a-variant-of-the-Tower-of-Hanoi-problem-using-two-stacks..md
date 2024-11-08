@@ -25,6 +25,7 @@ To solve this variant efficiently, we introduce Intelligence Insertion Sort (IIS
 
 
 #### 2. Problem Definition
+<img width="711" alt="Screenshot 2024-11-08 at 11 13 11" src="https://github.com/user-attachments/assets/632bb882-bff3-41eb-8932-c52933d51c01">
 
 sa : swap a - swap the first 2 elements at the top of stack a. Do nothing if there is only one or no element).
 sb : swap b - swap the first 2 elements at the top of stack b. Do nothing if there is only one or no element).
@@ -110,6 +111,7 @@ We performed a benchmark on a sample of \( n \) disks, measuring the number of m
 
 
 4.2 Results and Discussion
+<img width="752" alt="Screenshot 2024-11-08 at 11 12 51" src="https://github.com/user-attachments/assets/5a9662c6-2bc1-4c0e-a461-75da3e04a3fe">
 
 
 4.3 Summary
